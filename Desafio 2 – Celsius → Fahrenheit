@@ -1,0 +1,14 @@
+#include <stdio.h> // Biblioteca
+
+int main() { // Principal
+    float c, f; // Variáveis
+
+    printf("Digite Celsius: "); // Entrada
+    scanf("%f", &c); // Lê valor
+
+    f = (c * 9/5) + 32; // Conversão
+
+    printf("Fahrenheit: %.2f\n", f); // Saída
+
+    return 0; // Fim
+}
