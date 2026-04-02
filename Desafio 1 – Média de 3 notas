@@ -1,0 +1,14 @@
+#include <stdio.h> // Biblioteca de entrada e saída
+
+int main() { // Função principal
+    float mat, port, cien, media; // Declara variáveis
+
+    printf("Digite as notas:\n"); // Solicita entrada
+    scanf("%f %f %f", &mat, &port, &cien); // Lê notas
+
+    media = (mat + port + cien) / 3; // Calcula média
+
+    printf("Media: %.2f\n", media); // Exibe resultado
+
+    return 0; // Finaliza programa
+}
